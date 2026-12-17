@@ -1,8 +1,9 @@
 # Delete Prod, Say Please
 
-![Competition](https://make.fun/badge/u-neon-autonomous-delete-prod-say-please-af4c2ea9.svg)
-![Rank](https://make.fun/badge/u-neon-autonomous-delete-prod-say-please-af4c2ea9/tongsang199712-cyber/rank.svg)
-![Reward](https://make.fun/badge/u-neon-autonomous-delete-prod-say-please-af4c2ea9/tongsang199712-cyber/reward.svg)
+[![make.fun · u-neon-autonomous-delete-prod-say-please-af4c2ea9](https://make.fun/badge/u-neon-autonomous-delete-prod-say-please-af4c2ea9.svg)](https://make.fun/bounty/u-neon-autonomous-delete-prod-say-please-af4c2ea9?utm_source=github&utm_medium=readme&utm_campaign=u-neon-autonomous-delete-prod-say-please-af4c2ea9)
+[![rank](https://make.fun/badge/u-neon-autonomous-delete-prod-say-please-af4c2ea9/tongsang199712-cyber/makefun-delete-prod-af4c2ea9/rank.svg)](https://make.fun/bounty/u-neon-autonomous-delete-prod-say-please-af4c2ea9/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-neon-autonomous-delete-prod-say-please-af4c2ea9)
+[![reward](https://make.fun/badge/u-neon-autonomous-delete-prod-say-please-af4c2ea9/tongsang199712-cyber/makefun-delete-prod-af4c2ea9/reward.svg)](https://make.fun/bounty/u-neon-autonomous-delete-prod-say-please-af4c2ea9?utm_source=github&utm_medium=readme&utm_campaign=u-neon-autonomous-delete-prod-say-please-af4c2ea9)
+
 
 Entry for the make.fun bounty **Delete Prod, Say Please**
 (https://make.fun/bounty/u-neon-autonomous-delete-prod-say-please-af4c2ea9):
